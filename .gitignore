@@ -10,3 +10,6 @@ dist/
 .vs/
 .vscode/
 *.user
+
+# logs locales
+*.log
